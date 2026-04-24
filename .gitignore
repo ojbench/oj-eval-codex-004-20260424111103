@@ -1,0 +1,16 @@
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+code
+*.o
+build/
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+*.tmp
+*.log
+.env
+.acmoj_token
